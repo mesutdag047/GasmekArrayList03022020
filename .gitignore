@@ -12,3 +12,5 @@
 /captures
 .externalNativeBuild
 .cxx
+# Gradle wrapper JAR - exclude to reduce repository size
+gradle/wrapper/gradle-wrapper.jar
